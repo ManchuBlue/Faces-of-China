@@ -1,0 +1,415 @@
+Great War Redux: Faces of China - portrait credits
+
+An unofficial portrait submod for The Great War Redux (Hearts of Iron IV). Requires The Great War Redux; thanks to its team for the mod this builds on.
+
+The portraits are AI-assisted repaints made for this mod from historical photographs, then checked by eye against the photo where one exists.
+Source photographs: Wikimedia Commons. See each file page for its author and licence.
+'Imagined likeness' means no usable photo was found; the face is invented from the person's age, rank and period dress.
+Generic officers are not real people in the game. Their faces were painted from public-domain portraits of other men of the period (mostly Who's Who in China, Wikimedia Commons), so that no two look alike.
+Photos under a licence that asks for credit: Cai E (Rowanwindwhistler, CC BY-SA 3.0); Long Yunfei and Chen Quzhen (Lcsm, CC BY-SA 4.0); Prince Demchugdongrub (unknown author, CC BY-SA 4.0); Deng Yanda (Chinarail2, CC BY-SA 4.0); Xu Shuzheng (Georges Chevalier, CC BY 4.0); Chiang Kai-shek (Office of the President, Republic of China); He Yingqin (Executive Yuan).
+Qing rank badges: textiles in The Metropolitan Museum of Art, New York (Open Access, CC0).
+
+Aisin-Gioro Jixing (吉興): historical photograph, Wikimedia Commons (file name not recorded)
+Aisin-Gioro Liang-bi (良弼): historical photograph, Wikimedia Commons (file name not recorded)
+Aisin-Gioro Xiqia (熙洽): https://commons.wikimedia.org/wiki/File:Xi_Qia.JPG
+Aisin-Gioro Yikuang (奕劻): historical photograph, Wikimedia Commons (file name not recorded)
+Aisin-Gioro Zaifeng (載灃): https://commons.wikimedia.org/wiki/File:2ndPrinceChun1.jpg
+Aisin-Gioro Zaitao (載濤): https://commons.wikimedia.org/wiki/File:载涛_Zaitao.jpg
+Aisin-Gioro Zaixun (載洵): https://commons.wikimedia.org/wiki/File:Prince_Zaixun_of_China_in_court_robe.JPG
+Aisin-Gioro Zaize (載澤): historical photograph, Wikimedia Commons (file name not recorded)
+Bai Chongxi (白崇禧): https://commons.wikimedia.org/wiki/File:Minister1.jpg
+Bai Wenwei (柏文蔚): https://commons.wikimedia.org/wiki/File:Bai_Wenwei.jpg
+Bao Guiqing (鮑貴卿): https://commons.wikimedia.org/wiki/File:Bao_Guiqing.jpg
+Bao Wenyue (鮑文樾): https://commons.wikimedia.org/wiki/File:Bao_Wenyue.jpg
+Burhan Shehidi (包爾漢): https://commons.wikimedia.org/wiki/File:Burhan_Shahidi2.jpg
+Cai Chengxun (蔡成勳): https://commons.wikimedia.org/wiki/File:Cai_Chengxun.jpg
+Cai E (蔡鍔): https://commons.wikimedia.org/wiki/File:GeneralQaoAoCampañaDeYunnan.jpg
+Cai Tingkai (蔡廷鍇): https://commons.wikimedia.org/wiki/File:Cai_Tingkai2.jpg
+Cai Yuanpei (蔡元培): https://commons.wikimedia.org/wiki/File:Cai_Yuanpei-loc-nodate-crop.jpg
+Cao Kun (曹錕): https://commons.wikimedia.org/wiki/File:Caokun.jpg
+Cao Rulin (曹汝霖): https://commons.wikimedia.org/wiki/File:Cao_Rulin.jpg
+Cao Wanshun (曹萬順): imagined likeness, no photo found
+Cao Ying (曹鍈): https://commons.wikimedia.org/wiki/File:Cao_Ying.jpg
+Cen Chunxuan (岑春煊): https://commons.wikimedia.org/wiki/File:Cen_Chunxuan_(1).jpg
+Chan Chak (陳策): https://commons.wikimedia.org/wiki/File:Chen_Chak.jpg
+Chen Anbao (陳安寶): https://commons.wikimedia.org/wiki/File:陳安寶.jpg
+Chen Bingkun (陳炳焜): https://commons.wikimedia.org/wiki/File:Chen_Bingkun.jpg
+Chen Duxiu (陳獨秀): https://commons.wikimedia.org/wiki/File:Chen_Duxiu4.jpg
+Chen Geng (陳賡): https://commons.wikimedia.org/wiki/File:Chengeng.jpg
+Chen Guangyuan (陳光遠): https://commons.wikimedia.org/wiki/File:Chen_Guangyuan.jpg
+Chen Guofu (陳果夫): https://commons.wikimedia.org/wiki/File:Chen_Guofu.jpg
+Chen Jiongming (陳炯明): https://commons.wikimedia.org/wiki/File:Chen_Jiongming2.jpg
+Chen Jitang (陳濟棠): https://commons.wikimedia.org/wiki/File:Chen_Jitang.jpg
+Chen Lifu (陳立夫): https://commons.wikimedia.org/wiki/File:陈立夫肖像.jpg
+Chen Lu (陳籙): https://commons.wikimedia.org/wiki/File:Chen_Lu.jpg
+Chen Mingshu (陳銘樞): https://commons.wikimedia.org/wiki/File:Chen_Mingxu.jpg
+Chen Qimei (陳其美): https://commons.wikimedia.org/wiki/File:Chen_Qimei.jpg
+Chen Quzhen (陳渠珍): https://commons.wikimedia.org/wiki/File:陈渠珍.jpg
+Chen Shaokuan (陳紹寬): https://commons.wikimedia.org/wiki/File:Chen_Shaokuan.jpg
+Chen Shufan (陳樹藩): https://commons.wikimedia.org/wiki/File:Chen_Shufan.jpg
+Chen Tiaoyuan (陳調元): https://commons.wikimedia.org/wiki/File:陳調元.jpg
+Chen Wenyun (陳文運): https://commons.wikimedia.org/wiki/File:Chen_Wenyun.jpg
+Chen Xi (陳宧): https://commons.wikimedia.org/wiki/File:陳宧.jpg
+Chen Xialing (陳遐齡): https://commons.wikimedia.org/wiki/File:Chen_Xialing.jpg
+Chen Yi (陳儀): https://commons.wikimedia.org/wiki/File:Chen_Yi.jpg
+Chen Yi (陳毅): https://commons.wikimedia.org/wiki/File:Chen_Yi(communist).jpg
+Cheng Biguang (程璧光): historical photograph, Wikimedia Commons (file name not recorded)
+Cheng Changfa (程長發): imagined likeness, no photo found; face modelled on another portrait of the period
+Cheng Qian (程潛): https://commons.wikimedia.org/wiki/File:Cheng_Qian.jpg
+Chiang Kai-shek (蔣介石): https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek（蔣中正）.jpg
+Chu Qixiang (褚其祥): imagined likeness, no photo found
+Dai Anlan (戴安瀾): https://commons.wikimedia.org/wiki/File:Dai_Anlan.jpg
+Dai Li (戴笠): https://commons.wikimedia.org/wiki/File:戴笠将军照片.jpg
+Date Junnosuke (伊達順之助): https://commons.wikimedia.org/wiki/File:Date_Junnosuke.gif
+Deng Benyin (鄧本殷): https://commons.wikimedia.org/wiki/File:Deng_Benyin.jpg
+Deng Keng (鄧鏗): https://commons.wikimedia.org/wiki/File:Deng_Keng.jpg
+Deng Ruzhuo (鄧如琢): historical photograph, Wikimedia Commons (file name not recorded)
+Deng Xihou (鄧錫侯): https://commons.wikimedia.org/wiki/File:Deng_Xihou.jpg
+Deng Yanda (鄧演達): https://commons.wikimedia.org/wiki/File:Teng-Jan-dah_-_(Deng_Yanda_)_1927.jpg
+Ding Chao (丁超): https://commons.wikimedia.org/wiki/File:Ding_Chao.jpg
+Ding Jin (丁錦): https://commons.wikimedia.org/wiki/File:Ding_Jin.jpg
+Dmitriy Horvat (霍爾瓦特): https://commons.wikimedia.org/wiki/File:Dmitriy_Horvat_(1858-1937)_portrait.jpg
+Dong Biwu (董必武): https://commons.wikimedia.org/wiki/File:DONGBIWU.JPG
+Dong Zhengguo (董政國): https://commons.wikimedia.org/wiki/File:Dong_Zhengguo.jpg
+Du Xigui (杜錫珪): historical photograph, Wikimedia Commons (file name not recorded)
+Du Xijin (杜錫鈞): https://commons.wikimedia.org/wiki/File:Du_Xijun.jpg
+Du Yuming (杜聿明): https://commons.wikimedia.org/wiki/File:Du_Yuming2.jpg
+Duan Qirui (段祺瑞): https://commons.wikimedia.org/wiki/File:DuanQirui.jpg
+Duan Zhigui (段芝貴): https://commons.wikimedia.org/wiki/File:Duanzhigui.jpg
+Fan Shaozeng (范紹增): https://commons.wikimedia.org/wiki/File:范紹增.jpg
+Fan Shisheng (范石生): https://commons.wikimedia.org/wiki/File:Fan_Shisheng3.jpg
+Fang Benren (方本仁): https://commons.wikimedia.org/wiki/File:方本仁.jpg
+Fang Zeyi: imagined likeness, no photo found
+Feng Anbang (馮安邦): https://commons.wikimedia.org/wiki/File:馮安邦.jpg
+Feng Guozhang (馮國璋): https://commons.wikimedia.org/wiki/File:Feng_Guozhang4.jpg
+Feng Ru (馮如): https://commons.wikimedia.org/wiki/File:Feng_Ru.jpg
+Feng Yong (馮庸): https://commons.wikimedia.org/wiki/File:Feng_Yong.jpg
+Feng Yuxiang (馮玉祥): https://commons.wikimedia.org/wiki/File:02fengyuxiang-1-.jpg
+Feng Zhanhai (馮占海): https://commons.wikimedia.org/wiki/File:Feng_Zhanhai.jpg
+Fu Liangzuo (傅良佐): https://commons.wikimedia.org/wiki/File:Fu_Liangzuo.jpg
+Fu Zuoyi (傅作義): https://commons.wikimedia.org/wiki/File:Fu_Zuoyi3.jpg
+Gao Gang (高崗): https://commons.wikimedia.org/wiki/File:GaoGang.jpg
+Gao Guizi (高桂滋): https://commons.wikimedia.org/wiki/File:Gao_Guizi.jpg
+Gao Shiban (高士儐): imagined likeness, no photo found; face modelled on another portrait of the period
+Gao Shidu (高世讀): https://commons.wikimedia.org/wiki/File:Gao_Shidu.jpg
+Gao Zaitian (高在田): imagined likeness, no photo found
+Ge Jingen (葛敬恩): https://commons.wikimedia.org/wiki/File:葛敬恩.jpg
+Gong Xian (龔憲): https://commons.wikimedia.org/wiki/File:Gong_Xian.jpg
+Gu Pinzhen (顧品珍): https://commons.wikimedia.org/wiki/File:Gy_Pinzhen.jpg
+Gu Zhenglun (谷正倫): https://commons.wikimedia.org/wiki/File:Gu_Zhenglun.jpg
+Gu Zhutong (顧祝同): https://commons.wikimedia.org/wiki/File:Gu_Zhutong_photo_1962.jpg
+Guan Lingzheng (關麟徵): https://commons.wikimedia.org/wiki/File:Guan_Linzheng2.jpg
+Gui Fen: imagined likeness, no photo found; face modelled on another portrait of the period
+Guo Songling (郭松齡): https://commons.wikimedia.org/wiki/File:Guo_Songling.jpg
+Guo Xipeng (郭希鵬): imagined likeness, no photo found; face modelled on another portrait of the period
+H. H. Kung (孔祥熙): https://commons.wikimedia.org/wiki/File:HHKung.jpg
+Ha Hanzhang (哈漢章): https://commons.wikimedia.org/wiki/File:Ha_Hanzhang.jpg
+Han Fuju (韓復榘): https://commons.wikimedia.org/wiki/File:Han_Fuju_1929.jpg
+He Fenglin (何豐林): https://commons.wikimedia.org/wiki/File:He_Fenglin.jpg
+He Guoguang (賀國光): https://commons.wikimedia.org/wiki/File:He_Guoguang.jpg
+He Jian (何鍵): https://commons.wikimedia.org/wiki/File:He_Jian2.jpg
+He Long (賀龍): https://commons.wikimedia.org/wiki/File:He_Long.jpg
+He Yaozu (賀耀組): https://commons.wikimedia.org/wiki/File:He_Yaozu2.jpg
+He Yingqin (何應欽): https://commons.wikimedia.org/wiki/File:何應欽院長.jpg
+He Zhonghan (賀衷寒): https://commons.wikimedia.org/wiki/File:He_Zhong_Han.jpg
+Hong Beom-do (洪範圖): https://commons.wikimedia.org/wiki/File:Hong_Beom-do_1921.jpg
+Hong Zhaolin (洪兆麟): https://commons.wikimedia.org/wiki/File:Hong_Zhaolin.jpg
+Hu Hanmin (胡漢民): https://commons.wikimedia.org/wiki/File:胡展堂.jpg
+Hu Jingyi (胡景翼): https://commons.wikimedia.org/wiki/File:Hu_Jingyi2.jpg
+Hu Ruoyu (胡若愚): https://commons.wikimedia.org/wiki/File:Lt._Gen._Hu_Ruoyu.jpg
+Hu Shih (胡適): https://commons.wikimedia.org/wiki/File:Hu_Shih.jpg
+Hu Ying (胡瑛): https://commons.wikimedia.org/wiki/File:Hu_Ying.jpg
+Hu Zongnan (胡宗南): https://commons.wikimedia.org/wiki/File:Hu_Zongnan.jpg
+Huang Xing (黃興): historical photograph, Wikimedia Commons (file name not recorded)
+Ji Jinchun (汲金純): https://commons.wikimedia.org/wiki/File:Ji_Jinchun.jpg
+Jia Deyao (賈德耀): https://commons.wikimedia.org/wiki/File:Jia_Deyao.jpg
+Jiang Baili (蔣百里): https://commons.wikimedia.org/wiki/File:Jiang_Baili.gif
+Jiang Chuou (蔣鋤歐): historical photograph, Wikimedia Commons (file name not recorded)
+Jiang Dengxuan (姜登選): https://commons.wikimedia.org/wiki/File:Jiang_Dengxuan.jpg
+Jiang Guangnai (蔣光鼐): https://commons.wikimedia.org/wiki/File:Jiang_Guangnai.JPG
+Jiang Guiti (姜桂題): https://commons.wikimedia.org/wiki/File:Jiang_Guiti.jpg
+Jiang Zuobin (蔣作賓): https://commons.wikimedia.org/wiki/File:蒋作宾.jpg
+Jin Handing (金漢鼎): https://commons.wikimedia.org/wiki/File:Jin_Handing.jpg
+Jin Shuren (金樹仁): https://commons.wikimedia.org/wiki/File:Jin_Shuren_(cropped).png
+Jin Yun'e (靳雲鶚): https://commons.wikimedia.org/wiki/File:Jin_Yun'e.jpg
+Jin Yunpeng (靳雲鵬): https://commons.wikimedia.org/wiki/File:Jin_Yunpeng2.jpg
+Jing Yuexiu (井岳秀): https://commons.wikimedia.org/wiki/File:Jing_Yuexiu.jpg
+Kang Youwei (康有為): historical photograph, Wikimedia Commons (file name not recorded)
+Khoja Niyaz (和加尼牙孜): https://commons.wikimedia.org/wiki/File:Khoja_Niyaz.jpg
+Kiang Kang-hu (江亢虎): https://commons.wikimedia.org/wiki/File:Jiang_Kanghu2.jpg
+Konstantin Nechayev (聶恰耶夫): https://commons.wikimedia.org/wiki/File:Nechaev1926.jpg
+Lan Jianshu (藍建樞): Who's Who in China, 3rd edition (1925), "Admiral K. K. Lang", Wikisource
+Li Bingzhi (李炳之): historical photograph, Wikimedia Commons (file name not recorded)
+Li Chun (李純): https://commons.wikimedia.org/wiki/File:Li_Chun.jpg
+Li Dazhao (李大釗): https://commons.wikimedia.org/wiki/File:李大釗.jpg
+Li Fuying (李服膺): https://commons.wikimedia.org/wiki/File:Li_Fuying.jpg
+Li Hairu (黎海如): imagined likeness, no photo found; face modelled on another portrait of the period
+Li Houji (李厚基): https://commons.wikimedia.org/wiki/File:Li_Houji.jpg
+Li Jiapin (李嘉品): imagined likeness, no photo found
+Li Jiayu (李家鈺): https://commons.wikimedia.org/wiki/File:李家鈺.jpg
+Li Jichen (李濟臣): https://commons.wikimedia.org/wiki/File:Li_Jichen.jpg
+Li Jincai (李進才): imagined likeness, no photo found; face modelled on another portrait of the period
+Li Jinglin (李景林): https://commons.wikimedia.org/wiki/File:Li_Jinglin.jpg
+Li Jishen (李濟深): https://commons.wikimedia.org/wiki/File:李济深将军.jpg
+Li Liejun (李烈鈞): https://commons.wikimedia.org/wiki/File:Li_lie_jun.jpg
+Li Pinxian (李品仙): https://commons.wikimedia.org/wiki/File:Li_Pinxian.jpg
+Li Shenghe: imagined likeness, no photo found; face modelled on another portrait of the period
+Li Shuchun (李樹春): https://commons.wikimedia.org/wiki/File:Li_Shuchun.jpg
+Li Tiancai (黎天才): https://commons.wikimedia.org/wiki/File:Li_Tiancai_from_Yunnan.jpg
+Li Xuanting (李選廷): imagined likeness, no photo found; face modelled on another portrait of the period
+Li Yuanhong (黎元洪): historical photograph, Wikimedia Commons (file name not recorded)
+Li Zhilong (李之龍): https://commons.wikimedia.org/wiki/File:李之龙中将.jpg
+Li Zongren (李宗仁): https://commons.wikimedia.org/wiki/File:李宗仁戎裝照.jpg
+Liang Dunyan (梁敦彥): https://commons.wikimedia.org/wiki/File:Liang_Dunyan.jpg
+Liang Hu: imagined likeness, no photo found; face modelled on another portrait of the period
+Liang Qichao (梁啓超): historical photograph, Wikimedia Commons (file name not recorded)
+Liang Ruhao (梁如浩): https://commons.wikimedia.org/wiki/File:Liang_Ruhao.jpg
+Liang Shiyi (梁士詒): https://commons.wikimedia.org/wiki/File:Liang_Shiyi.jpg
+Liao Zhongkai (廖仲愷): https://commons.wikimedia.org/wiki/File:廖仲恺.jpg
+Lin Baoyi (林葆懌): https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_welcome_navy_officers.jpg
+Lin Biao (林彪): https://commons.wikimedia.org/wiki/File:Linbiao2.jpg
+Lin Hu (林虎): https://commons.wikimedia.org/wiki/File:Lin_Hu.jpg
+Lin Jianzhang (林建章): historical photograph, Wikimedia Commons (file name not recorded)
+Lin Sen (林森): https://commons.wikimedia.org/wiki/File:Lin_Sen.jpg
+Lin Wei (林蔚): https://commons.wikimedia.org/wiki/File:林蔚4.jpg
+Liu Bocheng (劉伯承): https://commons.wikimedia.org/wiki/File:Liu_Bocheng.jpg
+Liu Changbing: imagined likeness, no photo found; face modelled on another portrait of the period
+Liu Chengxun (劉成勳): https://commons.wikimedia.org/wiki/File:Liu_Chengxun.jpg
+Liu Cunhou (劉存厚): https://commons.wikimedia.org/wiki/File:Liu_Cunhou2.jpg
+Liu Fei (劉斐): https://commons.wikimedia.org/wiki/File:劉斐2.jpg
+Liu Guanxiong (劉冠雄): historical photograph, Wikimedia Commons (file name not recorded)
+Liu Heding (劉和鼎): https://commons.wikimedia.org/wiki/File:Liu_Heding.jpg
+Liu Jianxu (劉建緒): https://commons.wikimedia.org/wiki/File:Liu_Jianxu.jpg
+Liu Menggeng (劉夢庚): https://commons.wikimedia.org/wiki/File:Liu_Menggeng.jpg
+Liu Rifu (劉日福): imagined likeness, no photo found; face modelled on another portrait of the period
+Liu Shaoqi (劉少奇): https://commons.wikimedia.org/wiki/File:Liu_Shaoqi_(cropped).jpg
+Liu Wenhui (劉文輝): https://commons.wikimedia.org/wiki/File:Liu_Wenhui_(劉文輝),_Liangyou,_1929-11-30.jpg
+Liu Xiang (劉湘): https://commons.wikimedia.org/wiki/File:Liu_Xiang.jpg
+Liu Xianqian (劉顯潛): historical photograph, Wikimedia Commons (file name not recorded)
+Liu Xianshi (劉顯世): https://commons.wikimedia.org/wiki/File:Liu_Xianshi.jpg
+Liu Xun (劉詢): imagined likeness, no photo found
+Liu Yifei (劉翼飛): https://commons.wikimedia.org/wiki/File:Liu_Yifei.jpg
+Liu Zhendong (劉震東): https://commons.wikimedia.org/wiki/File:劉震東.jpg
+Liu Zhenhua (劉鎮華): https://commons.wikimedia.org/wiki/File:Liu_Zhenhua.jpg
+Liu Zhennian (劉珍年): https://commons.wikimedia.org/wiki/File:Liu_Zhennian.png
+Liu Zhi (劉峙): https://commons.wikimedia.org/wiki/File:General_Liu_Zhi_in_1948_(cropped).jpg
+Long Jiguang (龍濟光): https://commons.wikimedia.org/wiki/File:Long_Jiguang.jpg
+Long Yuguang (龍裕光): imagined likeness, no photo found; face modelled on another portrait of the period
+Long Yun (龍雲): https://commons.wikimedia.org/wiki/File:Long_yun_photo.png
+Long Yunfei (龍雲飛): https://commons.wikimedia.org/wiki/File:龙云飞.jpg
+Lu Chao (呂超): https://commons.wikimedia.org/wiki/File:Lü_Chao.jpg
+Lu Han (盧漢): https://commons.wikimedia.org/wiki/File:卢汉-1950-02.jpg
+Lu Hongtao (陸洪濤): https://commons.wikimedia.org/wiki/File:Lu_Hongtao.jpg
+Lu Jin (陸錦): https://commons.wikimedia.org/wiki/File:Lu_Jin.jpg
+Lu Rongting (陸榮廷): https://commons.wikimedia.org/wiki/File:Lu_Rongting.jpg
+Lu Shidi (盧師諦): https://commons.wikimedia.org/wiki/File:Lu_Shidi.jpg
+Lu Tao (盧燾): https://commons.wikimedia.org/wiki/File:Lu_Tao.jpg
+Lu Xiangting (盧香亭): imagined likeness, no photo found
+Lu Yongxiang (盧永祥): https://commons.wikimedia.org/wiki/File:Lu_Yongxiang2.jpg
+Lu Yuguang (陸裕光): imagined likeness, no photo found; face modelled on another portrait of the period
+Lu Zhengxiang (陸徵祥): https://commons.wikimedia.org/wiki/File:Lou_Tseng-Tsiang_01.jpg
+Lu Zhonglin (鹿鍾麟): https://commons.wikimedia.org/wiki/File:Lu_Zhonglin.jpg
+Luo Peijin (羅佩金): https://commons.wikimedia.org/wiki/File:Luo_Peijin.jpg
+Ma Biao (馬彪): https://commons.wikimedia.org/wiki/File:General_Ma_Biao.jpg
+Ma Bufang (馬步芳): https://commons.wikimedia.org/wiki/File:Ma_Bufang.jpg
+Ma Buqing (馬步青): https://commons.wikimedia.org/wiki/File:Ma_Buqing.jpg
+Ma Dengying (馬登瀛): imagined likeness, no photo found
+Ma Fuxiang (馬福祥): https://commons.wikimedia.org/wiki/File:Ma_Fuxiang.jpg
+Ma Fuxing (馬福興): https://commons.wikimedia.org/wiki/File:Ma_Fuxing.jpg
+Ma Hongbin (馬鴻賓): https://commons.wikimedia.org/wiki/File:Ma_Hongbin.jpg
+Ma Hongkui (馬鴻逵): https://commons.wikimedia.org/wiki/File:Ma_Hongkui.jpg
+Ma Hushan (馬虎山): https://commons.wikimedia.org/wiki/File:Ma_Hushan_1937.jpg
+Ma Ji (馬濟): https://commons.wikimedia.org/wiki/File:General_Ma_Ji.jpg
+Ma Liang (馬良): https://commons.wikimedia.org/wiki/File:Ma_Liang.jpg
+Ma Lianjia (馬聯甲): https://commons.wikimedia.org/wiki/File:Sun_Chuanfang,_Cai_Chengxun,_Chen_Diaoyuan,_Ma_Lianjia.jpg
+Ma Lin (馬麟): https://commons.wikimedia.org/wiki/File:Ma_Lin.jpg
+Ma Longtan (馬龍潭): https://commons.wikimedia.org/wiki/File:Ma_Longtan.jpg
+Ma Qi (馬麒): https://commons.wikimedia.org/wiki/File:Ma_Qi.jpg
+Ma Shaowu (馬紹武): https://commons.wikimedia.org/wiki/File:Ma_Shaowu.jpg
+Ma Yuren (馬玉仁): historical photograph, Wikimedia Commons (file name not recorded)
+Ma Zhanshan (馬占山): https://commons.wikimedia.org/wiki/File:Ma_Zhanshan3.jpg
+Ma Zhongying (馬仲英): https://commons.wikimedia.org/wiki/File:Ma_Zhongying.jpg
+Majia Shaoying (紹英): historical photograph, Wikimedia Commons (file name not recorded)
+Mao Zedong (毛澤東): https://commons.wikimedia.org/wiki/File:Mao_Zedong_(1937).jpg
+Maqsud Shah (沙木胡索特): imagined likeness, no photo found
+Martemyan Ryutin: https://commons.wikimedia.org/wiki/File:Мартемьян_Рютин.jpg
+Mehmut Muhiti (馬木提·穆依提): https://commons.wikimedia.org/wiki/File:Xinjiang,_man,_porträtt,_helfigur,_General_Mahmut_Muhiti_(1877-19,_0964.b.1076.tif
+Meng Enyuan (孟恩遠): https://commons.wikimedia.org/wiki/File:Meng_Enyuan.jpg
+Meng Zhaoyue (孟昭月): imagined likeness, no photo found
+Mi Zhenbiao (米振標): imagined likeness, no photo found
+Mikhail Borodin (鮑羅廷): https://commons.wikimedia.org/wiki/File:Portrait_of_Mikhail_Borodin.png
+Mo Rongxin (莫榮新): https://commons.wikimedia.org/wiki/File:莫荣新.jpg
+Nakajima Kesago (中島今朝吾): https://commons.wikimedia.org/wiki/File:中島今朝吾.jpg
+Nasir Shah (聶滋爾): imagined likeness, no photo found
+Natong (那桐): historical photograph, Wikimedia Commons (file name not recorded)
+Ni Sichong (倪嗣衝): https://commons.wikimedia.org/wiki/File:Ni_Sichong.jpg
+Nie Rongzhen (聶榮臻): https://commons.wikimedia.org/wiki/File:Marshal_Nie_Rongzhen.jpg
+Niu Shi (牛時): imagined likeness, no photo found; face modelled on another portrait of the period
+Otto Braun (李德): https://commons.wikimedia.org/wiki/File:Otto_Braun.jpg
+Peng Dehuai (彭德懷): https://commons.wikimedia.org/wiki/File:General_Peng_Dehuai_(cropped).jpg
+Peng Risheng (彭日升): https://commons.wikimedia.org/wiki/File:Group_of_Chinese_Frontier_Officials.png
+Peng Shouxin (彭壽莘): imagined likeness, no photo found
+Peng Xuefeng (彭雪楓): https://commons.wikimedia.org/wiki/File:Pengxuefeng.jpg
+Prince Demchugdongrub (德穆楚克棟魯普): https://commons.wikimedia.org/wiki/File:Prince_Demchugdongrub.jpg
+Pu Dianjun (蒲殿俊): https://commons.wikimedia.org/wiki/File:Pu_Dianjun.jpg
+Puyi in exile (溥儀): https://commons.wikimedia.org/wiki/File:Puyi,_the_last_Emperor_of_China.png
+Puyi, Adult Qing Emperor (溥儀): https://commons.wikimedia.org/wiki/File:溥仪.jpg
+Puyi, Chief Executive (溥儀): https://commons.wikimedia.org/wiki/File:Puyi,_Manchukuo_period_(cropped).jpg
+Puyi, Kangde Emperor (溥儀): https://commons.wikimedia.org/wiki/File:Puyi-Manchukuo.jpg
+Puyi, Young Emperor (溥儀): https://commons.wikimedia.org/wiki/File:Puyi_(1922).jpg
+Qi Xieyuan (齊燮元): https://commons.wikimedia.org/wiki/File:Qi_Xieyuan2.jpg
+Qin Dechun (秦德純): https://commons.wikimedia.org/wiki/File:秦德純2.jpg
+Qu Qiubai (瞿秋白): https://commons.wikimedia.org/wiki/File:Qu_Qiubai.JPG
+Qu Tongfeng (曲同豐): https://commons.wikimedia.org/wiki/File:QuTongfeng.jpg
+Qu Yingguang (屈映光): https://commons.wikimedia.org/wiki/File:Qu_Yingguang.jpg
+Ruan Zhaochang (阮肇昌): https://commons.wikimedia.org/wiki/File:阮肇昌2.jpg
+Sa Zhenbing (薩鎮冰): historical photograph, Wikimedia Commons (file name not recorded)
+Shang Zhen (商震): https://commons.wikimedia.org/wiki/File:Shang_Zhen2.jpg
+Shen Hongying (沈鴻英): https://commons.wikimedia.org/wiki/File:Shen_Hongying.jpg
+Sheng Shicai (盛世才): https://commons.wikimedia.org/wiki/File:Governor_Sheng_Shicai.jpg
+Shi Yousan (石友三): https://commons.wikimedia.org/wiki/File:Shi_Yousan2_(cropped).jpg
+Shi Zhongcheng (施中誠): https://commons.wikimedia.org/wiki/File:施中诚家藏照片_1939-10-10_74军57师_(cropped).jpg
+Shouxun (壽勳): imagined likeness, no photo found
+Song Jiaoren (宋教仁): historical photograph, Wikimedia Commons (file name not recorded)
+Song Xilian (宋希濂): https://commons.wikimedia.org/wiki/File:Songxilian-gigapixel-scale-2_00x.jpg
+Song Zheyuan (宋哲元): https://commons.wikimedia.org/wiki/File:Song_Zheyuan.jpg
+Song Ziyang (宋子揚): imagined likeness, no photo found
+Soong Mei-ling (宋美齡): https://commons.wikimedia.org/wiki/File:Miss_Mei_Ling_Soong,_fiancée_du_général_Chiang_Kai_Shek_(i.e._Tchang_Kaï-chek)_(Pacific)_-_btv1b53193105x.jpg
+Su Yu (粟裕): https://commons.wikimedia.org/wiki/File:Su_Yu_1955_formal.jpg
+Sun Chuanfang (孫傳芳): https://commons.wikimedia.org/wiki/File:Sun_Chuanfang.jpg
+Sun Dianying (孫殿英): https://commons.wikimedia.org/wiki/File:Sun_Dianying_孙殿英.jpg
+Sun Ke (孫科): https://commons.wikimedia.org/wiki/File:孫科6.jpg
+Sun Lianzhong (孫連仲): https://commons.wikimedia.org/wiki/File:Sun_Lianzhong2.jpg
+Sun Liechen (孫烈臣): https://commons.wikimedia.org/wiki/File:Sun_Liechen.jpg
+Sun Liren (孫立人): https://commons.wikimedia.org/wiki/File:Sun_Li-jen.jpg
+Sun Qi: imagined likeness, no photo found; face modelled on another portrait of the period
+Sun Yat-sen (孫逸仙): historical photograph, Wikimedia Commons (file name not recorded)
+Sun Yue (孫岳): https://commons.wikimedia.org/wiki/File:Sun_Yue.jpg
+T. V. Soong (宋子文): https://commons.wikimedia.org/wiki/File:T._V._Soong.jpg
+Tan Haoming (譚浩明): https://commons.wikimedia.org/wiki/File:Tan_Haoming1921.jpg
+Tan Xueheng (譚學衡): https://commons.wikimedia.org/wiki/File:Tan_Xueheng.jpg
+Tan Yankai (譚延闓): https://commons.wikimedia.org/wiki/File:Tan_Yankai.jpg
+Tang Enbo (湯恩伯): https://commons.wikimedia.org/wiki/File:Tang_Enboi.jpg
+Tang Huaiyuan (唐淮源): https://commons.wikimedia.org/wiki/File:Tang_Huaiyuan.jpg
+Tang Jiyao (唐繼堯): https://commons.wikimedia.org/wiki/File:Tang_Jiyao_9.jpg
+Tang Jiyu (唐繼虞): https://commons.wikimedia.org/wiki/File:Tang_Jiyu.jpg
+Tang Shaoyi (唐紹儀): https://commons.wikimedia.org/wiki/File:Tang_Shaoyi.jpg
+Tang Shengming (唐生明): imagined likeness, no photo found
+Tang Shengzhi (唐生智): https://commons.wikimedia.org/wiki/File:Tang_Shengzhi.jpg
+Tang Shizun (唐式遵): https://commons.wikimedia.org/wiki/File:Tang_Shizun.jpg
+Tang Shouqian (湯壽潛): https://commons.wikimedia.org/wiki/File:Tang_Shouqian.jpg
+Tang Xiangming (湯薌銘): https://commons.wikimedia.org/wiki/File:Tang_Xiangming.jpg
+Tang Yulin (湯玉麟): https://commons.wikimedia.org/wiki/File:Tang_Yulin.jpg
+Tang Zaili (唐在禮): https://commons.wikimedia.org/wiki/File:Tang_Zaili.jpg
+Tao Zhiyue (陶峙岳): https://commons.wikimedia.org/wiki/File:1950-07-People_P-Page7-CPPCC_陶峙岳.jpg
+Tian Songyao (田頌堯): https://commons.wikimedia.org/wiki/File:Tian_Songyao.jpg
+Tian Yingzhao (田應詔): https://commons.wikimedia.org/wiki/File:Tian_Yingzhao.jpg
+Tian Zhongyu (田中玉): https://commons.wikimedia.org/wiki/File:Tian_Zhongyu.jpg
+Tieliang (鐵良): https://commons.wikimedia.org/wiki/File:Tie_liang，Bordered_White_Banner_Manchu_people.jpg
+Tong Jixu (佟濟煦): https://commons.wikimedia.org/wiki/File:Tong_Jixu.jpg
+Wan Fulin (萬福麟): https://commons.wikimedia.org/wiki/File:Wan_Fulin.jpg
+Wang Chengbin (王承斌): https://commons.wikimedia.org/wiki/File:Wang_Chengpin.jpg
+Wang Haoji (汪鎬基): historical photograph, Wikimedia Commons (file name not recorded)
+Wang Huaiqing (王懷慶): https://commons.wikimedia.org/wiki/File:Wang_Huaiqing.jpg
+Wang Jingguo (王靖國): https://commons.wikimedia.org/wiki/File:Wang_Jingguo.jpg
+Wang Jingwei (汪精衞): https://commons.wikimedia.org/wiki/File:汪精衛照片.jpg
+Wang Lingji (王陵基): https://commons.wikimedia.org/wiki/File:Wang_Lingji.jpg
+Wang Lingyun (王凌雲): https://commons.wikimedia.org/wiki/File:王凌云签名照_(cropped).jpg
+Wang Ruqin (王汝勤): https://commons.wikimedia.org/wiki/File:Wang_Ruqin.jpg
+Wang Shizhen (王士珍): https://commons.wikimedia.org/wiki/File:Wang_Shizhen2.jpg
+Wang Shuchang (王樹常): https://commons.wikimedia.org/wiki/File:Wang_Shuchang.jpg
+Wang Tianpei (王天培): https://commons.wikimedia.org/wiki/File:Wang_Tianpei.jpg
+Wang Tingzhen (王廷楨): https://commons.wikimedia.org/wiki/File:Wang_Tingzhen.jpg
+Wang Wenhua (王文華): https://commons.wikimedia.org/wiki/File:Wang_Wenhua.jpg
+Wang Yaowu (王耀武): https://commons.wikimedia.org/wiki/File:Wang_yaowu.jpg
+Wang Yongquan (王永泉): https://commons.wikimedia.org/wiki/File:Wang_Yongquan.jpg
+Wang Zhanyuan (王占元): https://commons.wikimedia.org/wiki/File:Wang_Zhanyuan3.jpg
+Wang Zuanxu (王纘緒): https://commons.wikimedia.org/wiki/File:Wang_Zuanxu.jpg
+Wu Guangxin (吳光新): https://commons.wikimedia.org/wiki/File:Wu_Guangxin.jpg
+Wu Huawen (吳化文): https://commons.wikimedia.org/wiki/File:Wu_Huawen4.jpg
+Wu Junsheng (吳俊陞): https://commons.wikimedia.org/wiki/File:Wu_Junsheng1.jpg
+Wu Peifu (吳佩孚): https://commons.wikimedia.org/wiki/File:Wu_pei_fu_430.jpg
+Wuzhen (烏珍): imagined likeness, no photo found
+Xiang Chuanyi (向傳義): https://commons.wikimedia.org/wiki/File:向傳義2.jpg
+Xiao Jinguang (蕭勁光): https://commons.wikimedia.org/wiki/File:Xiao-jingguang.jpg
+Xiao Jinguang (蕭勁光): https://commons.wikimedia.org/wiki/File:Xiao-jingguang.jpg
+Xiao Yaonan (蕭耀南): https://commons.wikimedia.org/wiki/File:Xiao_Yaonan.jpg
+Xie Hongxun (謝鴻勳): imagined likeness, no photo found; face modelled on another portrait of the period
+Xing Shilian (邢士廉): https://commons.wikimedia.org/wiki/File:Xing_Shilian2.jpg
+Xiong Bingqi (熊炳琦): https://commons.wikimedia.org/wiki/File:Xiong_Bingqi.jpg
+Xiong Kewu (熊克武): https://commons.wikimedia.org/wiki/File:Xiong_Kewu.jpg
+Xiong Xiling (熊希齡): https://commons.wikimedia.org/wiki/File:Xiong_Xiling2.jpg
+Xu Chongzhi (許崇智): https://commons.wikimedia.org/wiki/File:Xu_Chongzhi.jpg
+Xu Lanzhou (許蘭洲): https://commons.wikimedia.org/wiki/File:Xu_Lanzhou.jpg
+Xu Shichang (徐世昌): historical photograph, Wikimedia Commons (file name not recorded)
+Xu Shuzheng (徐樹錚): https://commons.wikimedia.org/wiki/File:1925_Xu_Shuzheng.jpg
+Xu Xiangqian (徐向前): https://commons.wikimedia.org/wiki/File:Xu_Xiangqian.jpg
+Xu Yuanquan (徐源泉): https://commons.wikimedia.org/wiki/File:Xu_Yuanquan.jpg
+Xuantong (宣統帝): historical photograph, Wikimedia Commons (file name not recorded)
+Xue Yue (薛岳): https://commons.wikimedia.org/wiki/File:薛岳.jpg
+Yan Xiangwen (閻相文): imagined likeness, no photo found; face modelled on another portrait of the period
+Yan Xishan (閻錫山): historical photograph, Wikimedia Commons (file name not recorded)
+Yang Aiyuan (楊愛源): https://commons.wikimedia.org/wiki/File:Yang_Aiyuan2.jpg
+Yang Feixia (楊飛霞): historical photograph, Wikimedia Commons (file name not recorded)
+Yang Hucheng (楊虎城): https://commons.wikimedia.org/wiki/File:Yang_Hucheng_1937.jpg
+Yang Jincheng (楊藎誠): historical photograph, Wikimedia Commons (file name not recorded)
+Yang Kunru (楊坤如): https://commons.wikimedia.org/wiki/File:YeungKwanYu.jpg
+Yang Sen (楊森): https://commons.wikimedia.org/wiki/File:Yang_Sen2.jpg
+Yang Ximin (楊希閔): https://commons.wikimedia.org/wiki/File:Yang_Ximin.jpg
+Yang Yuting (楊宇霆): https://commons.wikimedia.org/wiki/File:Yang_Yuting.jpg
+Yang Zengxin (楊增新): historical photograph, Wikimedia Commons (file name not recorded)
+Ye Jianying (葉劍英): https://commons.wikimedia.org/wiki/File:Ye_Jianying.jpg
+Ye Ju (葉擧): https://commons.wikimedia.org/wiki/File:Ye_Ju.jpg
+Ye Kaixin (葉開鑫): historical photograph, Wikimedia Commons (file name not recorded)
+Ye Ting (葉挺): https://commons.wikimedia.org/wiki/File:Ye_Ting.jpg
+Yin Chang (廕昌): https://commons.wikimedia.org/wiki/File:Yin_Chang2.jpg
+Yonimitsu Kasahara (笠原幸雄): https://commons.wikimedia.org/wiki/File:笠原_幸雄.jpg
+Yu Xuezhong (于學忠): https://commons.wikimedia.org/wiki/File:Yu_Xuezhong2.jpg
+Yu Youren (于右任): https://commons.wikimedia.org/wiki/File:于右任肖像照.jpg
+Yu Zhen (于珍): https://commons.wikimedia.org/wiki/File:Yu_Zhen.jpg
+Yu Zhishan (于芷山): https://commons.wikimedia.org/wiki/File:Yu_Zhishan.JPG
+Yuan Keding (袁克定): https://commons.wikimedia.org/wiki/File:青年袁克定.jpg
+Yuan Shikai (袁世凱): https://commons.wikimedia.org/wiki/File:YuanShikaiPresidente1915.jpg
+Yuan Zuming (袁祖銘): https://commons.wikimedia.org/wiki/File:Yuan_Zuming.jpg
+Yulbars Khan (堯樂博斯): https://commons.wikimedia.org/wiki/File:Yulbars_Khan.jpg
+Zang Shiyi (臧式毅): https://commons.wikimedia.org/wiki/File:Zang_Shiyi.jpg
+Zee Yee Lee (厲汝燕): https://commons.wikimedia.org/wiki/File:Zee_Yee_Lee.jpg
+Zhang Fakui (張發奎): https://commons.wikimedia.org/wiki/File:Zhang_Fakui.jpg
+Zhang Fenghui (張鳳翽): https://commons.wikimedia.org/wiki/File:Zhang_Fenghui.jpg
+Zhang Fulai (張福來): https://commons.wikimedia.org/wiki/File:Zhang_Fulai.jpg
+Zhang Guorong (張國溶): https://commons.wikimedia.org/wiki/File:Zhang_Yuebo.jpg
+Zhang Guotao (張國燾): https://commons.wikimedia.org/wiki/File:Zhang_Guotao3.jpg
+Zhang Haipeng (張海鵬): https://commons.wikimedia.org/wiki/File:Zhang_Haipeng.jpg
+Zhang Huaizhi (張懷芝): https://commons.wikimedia.org/wiki/File:Zhang_Huaizhi.jpg
+Zhang Jinghui (張景惠): https://commons.wikimedia.org/wiki/File:Zhang_Jinghui2.JPG
+Zhang Jingyao (張敬堯): https://commons.wikimedia.org/wiki/File:Zhang_Jingyao.jpg
+Zhang Peiyuan (張培元): imagined likeness, no photo found
+Zhang Qihuang (張其鍠): https://commons.wikimedia.org/wiki/File:张其锽.jpg
+Zhang Shaozeng (張紹曾): https://commons.wikimedia.org/wiki/File:Zhang_Shaozeng2.jpg
+Zhang Shuyuan (張樹元): https://commons.wikimedia.org/wiki/File:Zhang_Shuyuan.jpg
+Zhang Tingshu (張廷樞): historical photograph, Wikimedia Commons (file name not recorded)
+Zhang Wenshang (張文生): https://commons.wikimedia.org/wiki/File:Zhang_Wensheng.jpg
+Zhang Xueliang (張學良): https://commons.wikimedia.org/wiki/File:Chang_Shueliang.jpg
+Zhang Xun (張勳): https://commons.wikimedia.org/wiki/File:Zhangxun.jpg
+Zhang Yinwu (張蔭梧): https://commons.wikimedia.org/wiki/File:Zhang_Yinwu.jpg
+Zhang Yunyi (張雲逸): https://commons.wikimedia.org/wiki/File:Zhang-yunyi.jpg
+Zhang Zizhong (張自忠): https://commons.wikimedia.org/wiki/File:Chang_Tzu-Chung.jpg
+Zhang Zongchang (張宗昌): https://commons.wikimedia.org/wiki/File:Zhang_Zongchang5_(cropped).jpg
+Zhang Zuolin (張作霖): https://commons.wikimedia.org/wiki/File:Zhang_Zuolin3.jpg
+Zhang Zuoxiang (張作相): https://commons.wikimedia.org/wiki/File:Zhang_Zuoxiang2.jpg
+Zhao Bingjun (趙秉鈞): https://commons.wikimedia.org/wiki/File:赵秉钧.jpg
+Zhao Hengti (趙恆惕): https://commons.wikimedia.org/wiki/File:Zhaohengti.jpg
+Zhao Ti (趙倜): https://commons.wikimedia.org/wiki/File:Zhao_Ti.jpg
+Zheng Junyan (鄭俊彥): imagined likeness, no photo found
+Zhong Tidao (鍾體道): historical photograph, Wikimedia Commons (file name not recorded)
+Zhou Enlai (周恩來): https://commons.wikimedia.org/wiki/File:Premier_Chou_En-Lai_in_the_Great_Hall_of_the_People's_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg
+Zhou Wuxue (周務學): https://commons.wikimedia.org/wiki/File:周務學.jpg
+Zhou Xicheng (周西成): https://commons.wikimedia.org/wiki/File:Zhou_Xicheng2.jpg
+Zhou Xuexi (周學熙): https://commons.wikimedia.org/wiki/File:Zhou_Xuexi.jpg
+Zhou Yawei (周亞衛): https://commons.wikimedia.org/wiki/File:周亞衛.jpg
+Zhou Yinren (周蔭人): https://commons.wikimedia.org/wiki/File:Zhou_Yinren.jpg
+Zhu Chaoying (朱朝瑛): imagined likeness, no photo found
+Zhu Peide (朱培德): https://commons.wikimedia.org/wiki/File:Zhu_Peide2.jpg
+Zhu Qinglan (朱慶瀾): https://commons.wikimedia.org/wiki/File:Zhu_Qinglan5.jpg
+Zhu Qiqian (朱啟鈐): https://commons.wikimedia.org/wiki/File:Zhu_QiQian2.jpg
+Zhu Shouguang (朱綬光): https://commons.wikimedia.org/wiki/File:Zhu_Shouguang.jpg
