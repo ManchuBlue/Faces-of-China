@@ -2,11 +2,11 @@
 
 # Great War Redux: Faces of China
 
-An unofficial portrait submod for [The Great War Redux](https://steamcommunity.com/sharedfiles/filedetails/?id=3365515312) (Hearts of Iron IV). It repaints 403 historical leaders, generals, admirals and advisors, and adds 307 generic officers, who serve as division commanders and ship captains for 35 Chinese and borderland factions.
+An unofficial portrait submod for [The Great War Redux](https://steamcommunity.com/sharedfiles/filedetails/?id=3365515312) (Hearts of Iron IV). It repaints 403 historical leaders, generals, admirals and advisors, and adds 347 generic officers, who serve as division commanders and ship captains for 35 Chinese and borderland factions.
 
 **[Open the gallery and who's who](https://manchublue.github.io/Faces-of-China/)**
 
-**[Download all portraits as image files](https://github.com/ManchuBlue/Faces-of-China/raw/main/downloads/Faces_of_China_portraits.zip)** (37 MB zip)
+**[Download all portraits as image files](https://github.com/ManchuBlue/Faces-of-China/raw/main/downloads/Faces_of_China_portraits.zip)** (39 MB zip)
 
 ## What is here
 
